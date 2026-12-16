@@ -1,3 +1,3 @@
-# GA6 chart reports
+# GA6 night chart report
 
-Automated chart reports are stored under `reports/<assignment-id>/`. Each assessment submission uses a commit-pinned `report.json` URL.
+Exact whole-dollar values extracted from the interactive chart tooltips.

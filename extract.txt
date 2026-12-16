@@ -1,0 +1,1 @@
+Reproducible extraction: open the assessment-provided chart in Chromium; hover each plotted point; read the date code and exact whole-dollar revenue from the chart tooltip; verify that every plotted date code appears once; write the values to report.json. Missing or conflicting tooltips are not guessed.
